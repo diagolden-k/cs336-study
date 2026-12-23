@@ -7,17 +7,21 @@ Stanford CS336 강의를 수강하며 **이론 정리, 코드 구현, 실험 로
 - 공식 GitHub: https://github.com/stanford-cs336
 - YouTube 강의 재생목록: https://www.youtube.com/playlist?list=PLoROMvodv4rMqXOcazWaTUHhq-yembLCV
 
-## 로컬 개발 환경
+## 로컬 개발 환경 & 학습 문서
 - **GPU:** NVIDIA GeForce RTX 2080 Ti (11GB VRAM, Turing `sm_75`)
 - **OS:** Windows (초기 정리 및 문서화) + WSL2 Ubuntu (본격 구현, Triton/분산 학습)
+- **12주 상세 학습 계획:** [docs/study-plan.md](docs/study-plan.md)
 - **환경 세팅 가이드:** [docs/setup-wsl2-2080ti.md](docs/setup-wsl2-2080ti.md)
+- **클라우드 GPU 활용 가이드:** [docs/cloud-gpu-guide.md](docs/cloud-gpu-guide.md)
 
 ## 저장소 구조
 ```text
 cs336-study/
 ├── README.md                  # 전체 진도표 및 학습 로드맵
 ├── docs/
-│   └── setup-wsl2-2080ti.md   # WSL2 + RTX 2080 Ti 환경 설정 가이드
+│   ├── study-plan.md          # 12주 주차별 상세 학습 계획 및 예산 가이드
+│   ├── setup-wsl2-2080ti.md   # WSL2 + RTX 2080 Ti 환경 설정 가이드
+│   └── cloud-gpu-guide.md     # 클라우드 GPU 플랫폼 비교 및 활용 전략
 ├── notes/                     # 강의별 필기 및 수식/개념 정리
 │   ├── README.md
 │   └── lec00-template.md
